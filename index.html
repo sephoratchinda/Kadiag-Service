@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KADIAG Service Automobile</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="nav-logo">
+        <img src="images/Logo.jpeg" alt="KADIAG Service Logo" />
+        <div class="nav-brand">
+          <span class="brand-name">KADIAG SERVICE</span>
+          <span class="brand-sub">Key Auto &amp; Diagnostic</span>
+        </div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about">À Propos</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#testimonials">Avis Clients</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:+237690860111" class="nav-cta">Appelez-nous</a>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">À Propos</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Galerie</a>
+      <a href="#testimonials">Avis Clients</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+237690860111">+237 690 86 01 11</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-tag">Diagnostic &amp; Réparation Automobile</span>
+        <h1 class="hero-title">
+          KADIAG<br /><span>SERVICE</span><br />AUTOMOBILE
+        </h1>
+        <p class="hero-sub">
+          Vous satisfaire est notre priorité. Diagnostic électronique,
+          réparation, sécurité et programmation automobile à Douala.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn-primary">Prendre Rendez-vous</a>
+          <a href="#services" class="btn-outline">Nos Services</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" id="stat1">2+</span>
+            <span class="stat-label">Ans d'Expérience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" id="stat2">100%</span>
+            <span class="stat-label">Satisfaction Client</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" id="stat3">6</span>
+            <span class="stat-label">Services Clés</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="about">
+      <p class="section-label">Qui Sommes-Nous</p>
+      <h2 class="section-title">
+        Experts en Diagnostic<br />&amp; Électronique Auto
+      </h2>
+      <p class="section-desc">
+        Fondée en 2023, KADIAG Service est votre garage de confiance spécialisé
+        dans le diagnostic électronique, la sécurité antivol et la programmation
+        automobile.
+      </p>
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="images/diagnostic.jpeg" alt="Technicien au travail" />
+          <div class="about-badge">
+            Depuis<br /><strong>2023</strong><small>À votre service</small>
+          </div>
+        </div>
+        <div>
+          <h3 class="about-right-title">
+            La Qualité et La Précision<br />Avant Tout
+          </h3>
+          <p class="about-right-p">
+            Notre équipe de techniciens certifiés utilise des équipements de
+            diagnostic de dernière génération pour identifier et résoudre tout
+            problème électronique ou mécanique sur votre véhicule.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">&#128300;</div>
+              <div class="feature-text">
+                <strong>Diagnostic Précis</strong
+                ><span
+                  >Identification rapide et fiable de toutes les pannes
+                  électroniques</span
+                >
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">&#128272;</div>
+              <div class="feature-text">
+                <strong>Sécurité Antivol</strong
+                ><span
+                  >Installation d'alarmes, traceurs GPS et systèmes de
+                  protection</span
+                >
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">&#128273;</div>
+              <div class="feature-text">
+                <strong>Programmation Auto</strong
+                ><span
+                  >Clés perdues, télécommandes, calculateurs et modules</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <p class="section-label">Nos Services</p>
+      <h2 class="section-title">Ce Que Nous<br />Proposons</h2>
+      <p class="section-desc">
+        Des solutions complètes pour tous vos besoins automobiles, de la
+        maintenance à la sécurité électronique.
+      </p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img
+              src="images/diagnostic.jpeg"
+              class="service-img"
+              alt="Diagnostic"
+            />
+          </div>
+          <div class="service-body">
+            <div class="service-icon">&#128269;</div>
+            <div class="service-title">Diagnostic Automobile</div>
+            <p class="service-desc">
+              Analyse complète des systèmes électroniques de votre véhicule avec
+              des équipements professionnels de pointe.
+            </p>
+            <span class="service-tag">Disponible</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img
+              src="images/Maintenance.jpg"
+              class="service-img"
+              alt="Maintenance"
+            />
+          </div>
+          <div class="service-body">
+            <div class="service-icon">&#128295;</div>
+            <div class="service-title">Maintenance Après-Vente</div>
+            <p class="service-desc">
+              Services de maintenance préventive et corrective pour assurer la
+              longévité et la performance de votre véhicule.
+            </p>
+            <span class="service-tag">Disponible</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="images/Alarme.jpeg" class="service-img" alt="Alarme" />
+          </div>
+          <div class="service-body">
+            <div class="service-icon">&#128680;</div>
+            <div class="service-title">Sécurité Antivol / Alarme</div>
+            <p class="service-desc">
+              Installation et configuration de kits d'alarme, télécommandes et
+              systèmes de protection contre le vol.
+            </p>
+            <span class="service-tag">Disponible</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img src="images/GPS.jpeg" class="service-img" alt="GPS" />
+          </div>
+          <div class="service-body">
+            <div class="service-icon">&#128225;</div>
+            <div class="service-title">Traceur GPS</div>
+            <p class="service-desc">
+              Installation de traceurs GPS 2G pour motos, voitures, camions et
+              bus. Suivi en temps réel de votre véhicule.
+            </p>
+            <span class="service-tag">Disponible</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img
+              src="images/Programmation.jpg"
+              class="service-img"
+              alt="Programmation"
+            />
+          </div>
+          <div class="service-body">
+            <div class="service-icon">&#128187;</div>
+            <div class="service-title">Programmation Automobile</div>
+            <p class="service-desc">
+              Programmation de clés perdues, calculateurs (ECU), modules et
+              télécommandes pour toutes marques.
+            </p>
+            <span class="service-tag">Disponible</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img-wrap">
+            <img
+              src="images/LecteurAndroide.png"
+              class="service-img"
+              alt="Android"
+            />
+          </div>
+          <div class="service-body">
+            <div class="service-icon">&#128241;</div>
+            <div class="service-title">Lecteur Androïde Auto</div>
+            <p class="service-desc">
+              Installation de lecteurs Android pour Prado 2016/2020, Tucson
+              ix35, Matrix 2007, L200 et autres modèles.
+            </p>
+            <span class="service-tag">En Stock</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section id="gallery">
+      <p class="section-label">Galerie</p>
+      <h2 class="section-title">Nos Réalisations</h2>
+      <p class="section-desc">
+        Découvrez quelques-uns de nos travaux et équipements disponibles.
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/electronic.jpeg" alt="Maintenance" />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/securite.jpeg" alt="Clés" />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/Nappevolant.jpeg" alt="Android" />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/Controle.jpeg" alt="Alarme" />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/DoubleCle.jpeg" alt="GPS" />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/Cle.png" alt="Programmation" />
+          <div class="gallery-overlay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TÉMOIGNAGES -->
+    <section id="testimonials">
+      <p class="section-label">Avis Clients</p>
+      <h2 class="section-title">Ce Que Disent<br />Nos Clients</h2>
+      <p class="section-desc">
+        La satisfaction de nos clients est notre plus grande fierté.
+      </p>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p class="testi-text">
+            Service exceptionnel ! Mon alarme a été installée en moins d'une
+            heure. L'équipe est professionnelle et très compétente. Je
+            recommande vivement KADIAG Service.
+          </p>
+          <div class="testi-footer">
+            <div class="testi-avatar">FZ</div>
+            <div>
+              <div class="testi-name">Fopa Zéphirin</div>
+              <div class="testi-role">Propriétaire – Toyota Prado</div>
+              <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p class="testi-text">
+            J'avais perdu ma clé de voiture et personne ne pouvait m'aider.
+            KADIAG a programmé une nouvelle clé en quelques heures seulement.
+            Travail impeccable !
+          </p>
+          <div class="testi-footer">
+            <div class="testi-avatar">KS</div>
+            <div>
+              <div class="testi-name">Kadji Sadrack</div>
+              <div class="testi-role">Clé perdue – Hyundai Tucson</div>
+              <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p class="testi-text">
+            Le diagnostic a révélé un problème que deux autres garages n'avaient
+            pas trouvé. Réparation rapide et prix raisonnable. Merci KADIAG
+            Service !
+          </p>
+          <div class="testi-footer">
+            <div class="testi-avatar">LJ</div>
+            <div>
+              <div class="testi-name">Lepawa Jacquéline</div>
+              <div class="testi-role">Diagnostic – Mitsubishi L200</div>
+              <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p class="testi-text">
+            Installation du traceur GPS parfaite. Je peux maintenant suivre mon
+            bus en temps réel. L'équipe a été patiente et a tout bien expliqué.
+          </p>
+          <div class="testi-footer">
+            <div class="testi-avatar">TS</div>
+            <div>
+              <div class="testi-name">Tchinda Sephora</div>
+              <div class="testi-role">GPS Tracker – Bus de transport</div>
+              <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p class="testi-text">
+            Le lecteur Android installé sur ma Matrix 2007 est incroyable. Son
+            et image parfaits. Équipe jeune, sérieuse et très réactive. Je
+            reviendrai sans hésitation.
+          </p>
+          <div class="testi-footer">
+            <div class="testi-avatar">LP</div>
+            <div>
+              <div class="testi-name">Lontchi Prince</div>
+              <div class="testi-role">Lecteur Android – Toyota Matrix</div>
+              <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <span class="testi-quote">"</span>
+          <p class="testi-text">
+            Très bon service après-vente. Ils m'ont rappelé après la réparation
+            pour s'assurer que tout allait bien. C'est rare et vraiment apprécié
+            !
+          </p>
+          <div class="testi-footer">
+            <div class="testi-avatar">MP</div>
+            <div>
+              <div class="testi-name">Mbarga Pierre</div>
+              <div class="testi-role">Maintenance – Hyundai ix35</div>
+              <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <p class="section-label">Nous Contacter</p>
+      <h2 class="section-title">Prenez Rendez-Vous</h2>
+      <p class="section-desc">
+        Notre équipe est disponible du lundi au samedi de 8h à 18h pour répondre
+        à tous vos besoins.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">&#128222;</div>
+            <div>
+              <h4>Téléphone</h4>
+              <a href="tel:+237690860111">+237 690 86 01 11</a><br />
+              <a href="tel:+237682900012">+237 682 90 00 12</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg
+                viewBox="0 0 32 32"
+                xmlns="http://www.w3.org/2000/svg"
+                style="width: 26px; height: 26px; fill: #25d366"
+              >
+                <path
+                  d="M16 0C7.164 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.769L0 32l8.469-2.018A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.28 13.28 0 01-6.787-1.857l-.486-.289-5.027 1.198 1.215-4.898-.316-.502A13.258 13.258 0 012.667 16C2.667 8.637 8.637 2.667 16 2.667S29.333 8.637 29.333 16 23.363 29.333 16 29.333zm7.273-9.91c-.398-.2-2.355-1.162-2.72-1.294-.366-.133-.632-.2-.898.2-.266.398-1.031 1.294-1.264 1.56-.233.266-.466.299-.864.1-.398-.2-1.681-.619-3.202-1.975-1.183-1.055-1.982-2.357-2.215-2.755-.233-.398-.025-.613.175-.811.18-.178.398-.465.598-.698.2-.233.266-.399.398-.665.133-.266.066-.499-.033-.698-.1-.2-.898-2.162-1.23-2.96-.324-.777-.653-.672-.898-.684l-.765-.013c-.266 0-.698.1-1.064.499s-1.398 1.362-1.398 3.324 1.431 3.857 1.631 4.123c.2.266 2.815 4.297 6.82 6.027.953.412 1.696.658 2.276.843.956.305 1.826.262 2.514.159.767-.115 2.355-.963 2.688-1.893.333-.93.333-1.727.233-1.893-.099-.166-.365-.266-.764-.465z"
+                />
+              </svg>
+            </div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/237682900012" target="_blank"
+                >+237 682 90 00 12</a
+              >
+              <p style="font-size: 0.8rem; color: #8892a0; margin-top: 3px">
+                Cliquez pour chatter directement
+              </p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#128231;</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:sostenetaha@gmail.com">sostenetaha@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#128336;</div>
+            <div>
+              <h4>Horaires d'Ouverture</h4>
+              <p>Lundi – Samedi : 8h00 – 18h00</p>
+              <p style="font-size: 0.8rem; color: #8892a0; margin-top: 3px">
+                Dimanche sur rendez-vous uniquement
+              </p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#128205;</div>
+            <div>
+              <h4>Localisation</h4>
+              <p>Douala, Bonabéri (rond point sappeur), Cameroun</p>
+              <a
+                href="https://www.google.com/maps/place//@4.0714316,9.675763,20.46z/data=!4m6!1m5!3m4!2zNMKwMDQnMTYuOSJOIDnCsDQwJzMzLjYiRQ!8m2!3d4.0713573!4d9.6760111?hl=en&entry=ttu"
+                target="_blank"
+                style="font-size: 0.85rem; color: #d42b2b; font-weight: 600"
+                >Voir sur Google Maps</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Envoyer un Message</h3>
+          <div class="form-group">
+            <label for="f-name">Votre Nom</label>
+            <input id="f-name" type="text" placeholder="Ex : Jean Mbarga" />
+          </div>
+          <div class="form-group">
+            <label for="f-phone">Téléphone / WhatsApp</label>
+            <input id="f-phone" type="tel" placeholder="+237 6XX XX XX XX" />
+          </div>
+          <div class="form-group">
+            <label for="f-service">Service Souhaité</label>
+            <select id="f-service">
+              <option value="">-- Choisir un service --</option>
+              <option>Diagnostic Automobile</option>
+              <option>Maintenance Après-Vente</option>
+              <option>Sécurité Antivol / Alarme</option>
+              <option>Traceur GPS</option>
+              <option>Programmation (Clé / Calculateur)</option>
+              <option>Lecteur Androïde</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="f-message">Message</label>
+            <textarea
+              id="f-message"
+              placeholder="Décrivez votre problème ou votre besoin..."
+            ></textarea>
+          </div>
+          <button class="form-submit" onclick="sendWhatsApp()">
+            <svg
+              viewBox="0 0 32 32"
+              xmlns="http://www.w3.org/2000/svg"
+              style="width: 20px; height: 20px; fill: white; flex-shrink: 0"
+            >
+              <path
+                d="M16 0C7.164 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.769L0 32l8.469-2.018A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm7.273 19.423c-.398-.2-2.355-1.162-2.72-1.294-.366-.133-.632-.2-.898.2-.266.398-1.031 1.294-1.264 1.56-.233.266-.466.299-.864.1-.398-.2-1.681-.619-3.202-1.975-1.183-1.055-1.982-2.357-2.215-2.755-.233-.398-.025-.613.175-.811.18-.178.398-.465.598-.698.2-.233.266-.399.398-.665.133-.266.066-.499-.033-.698-.1-.2-.898-2.162-1.23-2.96-.324-.777-.653-.672-.898-.684l-.765-.013c-.266 0-.698.1-1.064.499s-1.398 1.362-1.398 3.324 1.431 3.857 1.631 4.123c.2.266 2.815 4.297 6.82 6.027.953.412 1.696.658 2.276.843.956.305 1.826.262 2.514.159.767-.115 2.355-.963 2.688-1.893.333-.93.333-1.727.233-1.893-.099-.166-.365-.266-.764-.465z"
+              />
+            </svg>
+            Envoyer via WhatsApp
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <div id="map-section">
+      <div class="map-wrap">
+        <iframe
+          src="https://maps.google.com/maps?q=4.0713573,9.6760111&z=18&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <div class="map-info">
+          <h4>KADIAG Service</h4>
+          <p>Douala, Cameroun</p>
+          <p class="map-hours">8h00 – 18h00 | Lun–Sam</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="images/Logo.jpeg" alt="Logo KADIAG" />
+            <div>
+              <div class="footer-brand-name">KADIAG SERVICE</div>
+              <div class="footer-brand-sub">Key Auto &amp; Diagnostic</div>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Vous satisfaire est notre priorité. Spécialistes du diagnostic
+            électronique, de la sécurité antivol et de la programmation
+            automobile à Douala depuis 2023.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Diagnostic Auto</a></li>
+            <li><a href="#services">Maintenance Après-Vente</a></li>
+            <li><a href="#services">Sécurité Antivol</a></li>
+            <li><a href="#services">Traceur GPS</a></li>
+            <li><a href="#services">Programmation Auto</a></li>
+            <li><a href="#services">Lecteur Androïde</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="tel:+237690860111">+237 690 86 01 11</a></li>
+            <li><a href="tel:+237682900012">+237 682 90 00 12</a></li>
+            <li>
+              <a href="mailto:sostenetaha@gmail.com">sostenetaha@gmail.com</a>
+            </li>
+            <li><a href="#">Douala, Cameroun</a></li>
+            <li><a href="#">Lun–Sam : 8h – 18h</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 KADIAG Service Automobile. Tous droits réservés.</p>
+        <div class="social-links">
+          <a href="https://wa.me/237682900012" target="_blank" title="WhatsApp">
+            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M16 0C7.164 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.769L0 32l8.469-2.018A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm7.273 19.423c-.398-.2-2.355-1.162-2.72-1.294-.366-.133-.632-.2-.898.2-.266.398-1.031 1.294-1.264 1.56-.233.266-.466.299-.864.1-.398-.2-1.681-.619-3.202-1.975-1.183-1.055-1.982-2.357-2.215-2.755-.233-.398-.025-.613.175-.811.18-.178.398-.465.598-.698.2-.233.266-.399.398-.665.133-.266.066-.499-.033-.698-.1-.2-.898-2.162-1.23-2.96-.324-.777-.653-.672-.898-.684l-.765-.013c-.266 0-.698.1-1.064.499s-1.398 1.362-1.398 3.324 1.431 3.857 1.631 4.123c.2.266 2.815 4.297 6.82 6.027.953.412 1.696.658 2.276.843.956.305 1.826.262 2.514.159.767-.115 2.355-.963 2.688-1.893.333-.93.333-1.727.233-1.893-.099-.166-.365-.266-.764-.465z"
+              />
+            </svg>
+          </a>
+          <a href="mailto:sostenetaha@gmail.com" title="Email">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+              />
+            </svg>
+          </a>
+          <a href="tel:+237690860111" title="Appel">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.24 1.02l-2.21 2.2z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp floating button -->
+    <a
+      href="https://wa.me/237682900012"
+      class="wa-float"
+      target="_blank"
+      title="Chattez sur WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+        <path
+          d="M16 0C7.164 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.769L0 32l8.469-2.018A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.28 13.28 0 01-6.787-1.857l-.486-.289-5.027 1.198 1.215-4.898-.316-.502A13.258 13.258 0 012.667 16C2.667 8.637 8.637 2.667 16 2.667S29.333 8.637 29.333 16 23.363 29.333 16 29.333zm7.273-9.91c-.398-.2-2.355-1.162-2.72-1.294-.366-.133-.632-.2-.898.2-.266.398-1.031 1.294-1.264 1.56-.233.266-.466.299-.864.1-.398-.2-1.681-.619-3.202-1.975-1.183-1.055-1.982-2.357-2.215-2.755-.233-.398-.025-.613.175-.811.18-.178.398-.465.598-.698.2-.233.266-.399.398-.665.133-.266.066-.499-.033-.698-.1-.2-.898-2.162-1.23-2.96-.324-.777-.653-.672-.898-.684l-.765-.013c-.266 0-.698.1-1.064.499s-1.398 1.362-1.398 3.324 1.431 3.857 1.631 4.123c.2.266 2.815 4.297 6.82 6.027.953.412 1.696.658 2.276.843.956.305 1.826.262 2.514.159.767-.115 2.355-.963 2.688-1.893.333-.93.333-1.727.233-1.893-.099-.166-.365-.266-.764-.465z"
+        />
+      </svg>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
